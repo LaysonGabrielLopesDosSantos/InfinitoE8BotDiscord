@@ -40,7 +40,7 @@ if ! python -c "import discord" 2>/dev/null; then
 fi
 
 echo "iniciando o bot (ctrl+c para parar)..."
-python bot_um_ao_infinito.py
+python bot.py
 
 echo
 read -rp "o bot parou. pressione enter para fechar."
